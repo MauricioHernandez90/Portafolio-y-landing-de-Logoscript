@@ -25,6 +25,9 @@ html{scroll-behavior:smooth}
 body{font-family:'Sora',system-ui,sans-serif;background:var(--paper);color:var(--ink)}
 body:has(#proyectos){font-family:'Space Grotesk',system-ui,sans-serif;color:#fff}
 .catalog-home > .animate-rise{margin-right:68px}
+@media (max-width:700px){
+  .catalog-home > .animate-rise{margin-right:0}
+}
 .catalog-home #contacto :is(a,button){max-width:100%;overflow-wrap:anywhere}
 .font-serif-d{font-family:'Fraunces',Georgia,serif}
 .font-mono-d{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}

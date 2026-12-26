@@ -30,6 +30,12 @@
 .social-float__link:hover { background: #f5b800; color: #000; transform: scale(1.05); }
 .social-float__link:focus-visible { outline: 2px solid #f5b800; outline-offset: 2px; }
 
+@media (max-width: 700px) {
+  .social-float { gap: 6px; }
+  .social-float__link { width: 36px; height: 36px; }
+  .social-float__link svg { width: 18px; height: 18px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .social-float__link { transition: none; }
 }

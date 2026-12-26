@@ -37,6 +37,31 @@
 .demo-layout__content > [data-safe-area-inset-root] > .fixed.inset-0 { top: var(--demo-bar-height); }
 .demo-layout__content [id] { scroll-margin-top: calc(var(--demo-bar-height) + var(--demo-site-header-height)); }
 
+@media (max-width: 700px) {
+  .demo-layout, .demo-layout__content, .demo-layout__content > [data-safe-area-inset-root] { width: 100%; max-width: none; }
+  .demo-layout__content > .brisamar-page, .demo-layout__content > .dientitos-page { padding-right: 0; }
+  .demo-layout__content .social-links,
+  .demo-layout__content .hotel-socials,
+  .demo-layout__content section#inicio > nav[aria-label="Redes sociales"] {
+    position: fixed;
+    z-index: 50;
+    top: auto;
+    right: 12px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    left: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: calc(100dvh - 32px);
+    margin: 0;
+    overflow-y: auto;
+    transform: none;
+  }
+  .demo-layout__content .social-links__button,
+  .demo-layout__content .hotel-socials__link,
+  .demo-layout__content section#inicio > nav[aria-label="Redes sociales"] a { width: 36px; height: 36px; flex-shrink: 0; }
+}
+
 @media (max-width: 600px) {
   .demo-layout { --demo-bar-height: 88px; }
   .demo-layout__nav { gap: 8px; padding: 0 12px; }

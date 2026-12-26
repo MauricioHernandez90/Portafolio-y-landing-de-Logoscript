@@ -27,6 +27,14 @@ export default function App(){
           <p>Toda gran obra empieza con una palabra. Tomamos lo que tienes en la cabeza y lo convertimos en un sistema que funciona — para tu negocio, tu proyecto creativo o esa idea que no te deja dormir.</p>
           <div className="hero-actions">
             <a href="#contact" className="cta">Hablemos de tu idea</a>
+            <svg className="hero-bulb" width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#f5b800" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V18h6v-1.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z" />
+              <path d="M9 18h6" />
+              <path d="M10 22h4" />
+              <path d="M10 14c0-1 1-2 2-2s2 1 2 2" />
+              <path d="M10.5 14v2.5h3V14" />
+              <path d="M12 12v2" />
+            </svg>
           </div>
         </section>
 

@@ -58,7 +58,7 @@ export default function App() {
   };
 
   return (
-    <div data-safe-area-inset-root className="min-h-screen overflow-x-clip antialiased catalog-home bg-neutral-950 text-white selection:bg-brand-gold selection:text-neutral-950" style={{ boxSizing: "border-box", paddingTop: "var(--safe-area-inset-top)" }}>
+    <div data-safe-area-inset-root className="w-full min-h-screen antialiased catalog-home bg-neutral-950 text-white selection:bg-brand-gold selection:text-neutral-950" style={{ boxSizing: "border-box", paddingTop: "var(--safe-area-inset-top)" }}>
       <Home open={open} contact={contact} setContact={setContact} recordId={recordId} setRecordId={setRecordId} />
       <SocialFloat />
     </div>
