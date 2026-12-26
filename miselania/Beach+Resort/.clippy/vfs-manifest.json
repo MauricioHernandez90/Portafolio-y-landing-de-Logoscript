@@ -1,0 +1,372 @@
+[
+  {
+    "path": "App.tsx",
+    "file": {
+      "file_name": "/mnt/data/src/App.tsx",
+      "storage_handle": "",
+      "storage_type": "BASE64"
+    }
+  },
+  {
+    "path": "assets/276b8c221c73c2b4-image_6a28b3eb62e8.webp",
+    "file": {
+      "file_name": "gallery/image_6a28b3eb62e8.webp",
+      "storage_handle": "",
+      "storage_type": "EVERSTORE",
+      "fbid": 1617252041460842,
+      "mime": "image/webp",
+      "href": "https://scontent.xx.fbcdn.net/v/t39.105495-1/981122525_1797736541306419_8509311757837432575_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=107&_nc_ohc=lI3z5VUgRQYQ7kNvwE47BFW&sdl=0&ccb=14-4&oh=00_AQWtS1yjKaab3xI675ZJ_qCGUU-4hqSy-f-IOPtoWADABA&oe=6B34F67D&_nc_sid=a21977",
+      "source_identifiers": [
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617251991460847,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252008127512,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252024794177,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252041460842,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252058127507,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-0235252e5f936c1ae59bd315844251f5e61ad2f17b8a1ffa/actions"
+        }
+      ],
+      "source_tools": [
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact"
+      ],
+      "media_origin": "DIFFUSION"
+    }
+  },
+  {
+    "path": "assets/a0436a6c212a91bb-image_4e8c7ba59be7.webp",
+    "file": {
+      "file_name": "gallery/image_4e8c7ba59be7.webp",
+      "storage_handle": "",
+      "storage_type": "EVERSTORE",
+      "fbid": 1617252008127512,
+      "mime": "image/webp",
+      "href": "https://scontent.xx.fbcdn.net/v/t39.105495-1/939138010_1711650644017184_7922285666615420148_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=108&_nc_ohc=l65gXkf6JX0Q7kNvwEx8plX&sdl=0&ccb=14-4&oh=00_AQXSvA8yJgx5KWS7S-jd8THyfXlqOYm5QLnAJFq3HgzVpQ&oe=6B34FE9C&_nc_sid=a21977",
+      "source_identifiers": [
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617251991460847,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252008127512,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252024794177,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252041460842,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252058127507,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-0235252e5f936c1ae59bd315844251f5e61ad2f17b8a1ffa/actions"
+        }
+      ],
+      "source_tools": [
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact"
+      ],
+      "media_origin": "DIFFUSION"
+    }
+  },
+  {
+    "path": "assets/e3f478c13869464d-image_aeb720af1710.webp",
+    "file": {
+      "file_name": "gallery/image_aeb720af1710.webp",
+      "storage_handle": "",
+      "storage_type": "EVERSTORE",
+      "fbid": 1617251991460847,
+      "mime": "image/webp",
+      "href": "https://scontent.xx.fbcdn.net/v/t39.105495-1/981277686_1806800160404904_3056997377295467565_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=100&_nc_ohc=rMGvgVby5F8Q7kNvwGyKJEI&sdl=0&ccb=14-4&oh=00_AQUhYVYgK51igi84gWPVoZuSXig_C7q-8wMm3w7GuHsU1Q&oe=6B3523BE&_nc_sid=a21977",
+      "source_identifiers": [
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617251991460847,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252008127512,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252024794177,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252041460842,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252058127507,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-0235252e5f936c1ae59bd315844251f5e61ad2f17b8a1ffa/actions"
+        }
+      ],
+      "source_tools": [
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact"
+      ],
+      "media_origin": "DIFFUSION"
+    }
+  },
+  {
+    "path": "assets/e8c3ab925592fcb8-image_b84e43d1b3b5.webp",
+    "file": {
+      "file_name": "gallery/image_b84e43d1b3b5.webp",
+      "storage_handle": "",
+      "storage_type": "EVERSTORE",
+      "fbid": 1617252024794177,
+      "mime": "image/webp",
+      "href": "https://scontent.xx.fbcdn.net/v/t39.105495-1/982113881_1172410142179810_1656156470851334073_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=110&_nc_ohc=UbjJ7OjWe1AQ7kNvwE3JHjC&sdl=0&ccb=14-4&oh=00_AQW5QCZ2yUzzway-zXHNVaDSuH1qa1hp1Ly8nHPn0PVjRg&oe=6B352835&_nc_sid=a21977",
+      "source_identifiers": [
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617251991460847,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252008127512,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252024794177,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252041460842,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252058127507,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-0235252e5f936c1ae59bd315844251f5e61ad2f17b8a1ffa/actions"
+        }
+      ],
+      "source_tools": [
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact"
+      ],
+      "media_origin": "DIFFUSION"
+    }
+  },
+  {
+    "path": "assets/f5b05e1586bc568a-image_601bf7daa50a.webp",
+    "file": {
+      "file_name": "gallery/image_601bf7daa50a.webp",
+      "storage_handle": "",
+      "storage_type": "EVERSTORE",
+      "fbid": 1617252058127507,
+      "mime": "image/webp",
+      "href": "https://scontent.xx.fbcdn.net/v/t39.105495-1/938871558_1883163972681368_2521433484067577609_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=108&_nc_ohc=9M7Q-HBdATQQ7kNvwEGYMUF&sdl=0&ccb=14-4&oh=00_AQVIiVndgnAlyLG_6cH2BxxiFnps8DrNVtHoMio4UmflbQ&oe=6B35185E&_nc_sid=a21977",
+      "source_identifiers": [
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617251991460847,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252008127512,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252024794177,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252041460842,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252058127507,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-0235252e5f936c1ae59bd315844251f5e61ad2f17b8a1ffa/actions"
+        }
+      ],
+      "source_tools": [
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact"
+      ],
+      "media_origin": "DIFFUSION"
+    }
+  },
+  {
+    "path": "index.css",
+    "file": {
+      "file_name": "/mnt/data/src/index.css",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617251991460847,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252008127512,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252024794177,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252041460842,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "typed_fbid",
+          "value": {
+            "fbid": 1617252058127507,
+            "fbtype": 67656
+          }
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-0235252e5f936c1ae59bd315844251f5e61ad2f17b8a1ffa/actions"
+        }
+      ],
+      "source_tools": [
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact"
+      ]
+    }
+  }
+]

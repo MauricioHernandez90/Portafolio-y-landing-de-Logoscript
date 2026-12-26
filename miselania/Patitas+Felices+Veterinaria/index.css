@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --turq:#0fb3c8;
+  --turq-deep:#0899ad;
+  --navy:#073b5c;
+  --navy-2:#0a4a70;
+  --cream:#fff9ee;
+  --ink:#17384a;
+  --muted:#5b7482;
+  --sun:#ffc94d;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+.font-display{font-family:'Baloo 2','Nunito',system-ui,sans-serif}
+.blob{border-radius:58% 42% 55% 45%/48% 56% 44% 52%}
+.blob-2{border-radius:45% 55% 48% 52%/56% 44% 58% 42%}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(-1deg)}}
+.floaty{animation:floaty 5s ease-in-out infinite}
+@keyframes wiggle{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(8deg)}}
+.paw-wiggle:hover svg{animation:wiggle .5s ease-in-out}
+.card-lift{transition:transform .35s cubic-bezier(.2,.8,.3,1.2),box-shadow .35s ease}
+.card-lift:hover{transform:translateY(-8px) rotate(-.5deg);box-shadow:0 24px 40px -18px rgba(7,59,92,.35)}
+.btn-pop{transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.btn-pop:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 14px 24px -10px rgba(7,59,92,.55)}
+.btn-pop:active{transform:scale(.98)}
+input,select,textarea{outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--turq)!important;box-shadow:0 0 0 3px rgba(15,179,200,.25)}

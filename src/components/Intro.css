@@ -1,0 +1,133 @@
+
+.intro { position:fixed; inset:0; background:#050505; z-index:9999; display:flex; flex-direction:column; align-items:center; justify-content:center; overflow:hidden; }
+.skip-intro {
+	position: fixed;
+	bottom: 24px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 10001;
+	border: 1px solid rgba(253, 185, 19, 0.6);
+	border-radius: 999px;
+	background: rgba(5, 5, 5, 0.75);
+	color: #FDB913;
+	padding: 10px 18px;
+	font-family: 'JetBrains Mono', monospace;
+	font-size: 12px;
+	letter-spacing: 1px;
+	cursor: pointer;
+	backdrop-filter: blur(8px);
+	transition: background 0.2s ease, color 0.2s ease;
+}
+.skip-intro:hover,
+.skip-intro:focus-visible {
+	background: #FDB913;
+	color: #050505;
+	outline: none;
+}
+.glow { position:absolute; top:50%; left:50%; width:500px; height:500px; background:radial-gradient(circle, rgba(253,185,19,0.5) 0%, transparent 70%); filter:blur(30px); pointer-events:none; transition: all 0.1s linear; }
+.intro-logo { width:360px; max-width:80vw; height:auto; object-fit:contain; background:transparent; display:block; transition: transform 0.1s; }
+.intro-logo.shaking { animation: pressureShake 0.12s infinite; }
+@keyframes pressureShake { 0%{transform:translate(0,0) rotate(0deg)} 25%{transform:translate(var(--shake), calc(var(--shake) * -0.5)) rotate(0.5deg)} 50%{transform:translate(calc(var(--shake)*-0.7), var(--shake)) rotate(-0.5deg)} 75%{transform:translate(calc(var(--shake)*0.5), calc(var(--shake)*0.5)) rotate(0.3deg)} 100%{transform:translate(0,0) rotate(0deg)} }
+
+.bar-wrap { margin-top:48px; display:flex; flex-direction:column; align-items:center; gap:12px; }
+.bar-track { width:320px; height:4px; background:#1a1a1a; border-radius:4px; border:1px solid #222; overflow:hidden; position:relative; }
+.bar-fill { height:100%; background:#FDB913; box-shadow:0 0 12px rgba(253,185,19,0.6); position:relative; transition: width 0.1s linear; }
+.bar-dot { position:absolute; right:-4px; top:50%; transform:translateY(-50%); width:10px; height:10px; background:#FDB913; border-radius:50%; box-shadow:0 0 8px #FDB913; }
+.bar-label { font-size:10px; letter-spacing:2px; color:#666; font-family:'JetBrains Mono', monospace; }
+
+.flash-radial {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	z-index: 1;
+	background: radial-gradient(
+		circle at center,
+		#FFFFFF 0%,
+		#FFFFFF 30%,
+		rgba(255, 255, 255, 0.95) 50%,
+		rgba(255, 255, 255, 0.6) 75%,
+		rgba(255, 255, 255, 0) 100%
+	);
+	transform: scale(0);
+	animation: flashExpand 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes flashExpand {
+	0% {
+		transform: scale(0);
+		opacity: 0;
+	}
+	15% {
+		opacity: 1;
+	}
+	40% {
+		transform: scale(1.5);
+		opacity: 1;
+	}
+	55% {
+		transform: scale(2.5);
+		opacity: 1;
+	}
+	100% {
+		transform: scale(3);
+		opacity: 0;
+	}
+}
+
+.particles {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 2;
+}
+
+.bulb-phase {
+	position: fixed;
+	inset: 0;
+	background: #050505;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 10000;
+	animation: bulbFadeIn 0.9s ease forwards;
+	opacity: 0;
+}
+
+@keyframes bulbFadeIn {
+	from { opacity: 0; background: #FFFFFF; }
+	to { opacity: 1; background: #050505; }
+}
+.bulb-container { position:relative; display:flex; flex-direction:column; align-items:center; }
+.bulb-svg { overflow:visible; }
+.bulb-outline { stroke-dasharray: 600; stroke-dashoffset: 600; animation: draw 0.8s ease forwards; }
+@keyframes draw { to{ stroke-dashoffset:0 } }
+.filament { animation: filamentTremble 0.14s infinite; transform-origin:center; }
+@keyframes filamentTremble { 0%,100%{transform:translate(0,0)} 20%{transform:translate(-1px,1px) scale(1.02)} 40%{transform:translate(1px,-1px) scale(0.98)} 60%{transform:translate(-0.5px,0.5px)} 80%{transform:translate(0.5px,-0.5px)} }
+.filament-dot { animation: dotFlicker 0.18s infinite; }
+@keyframes dotFlicker { 0%,100%{opacity:1; filter:drop-shadow(0 0 6px white)} 50%{opacity:0.4; filter:drop-shadow(0 0 2px white)} }
+.bulb-halo { position:absolute; top:90px; left:50%; transform:translateX(-50%); width:280px; height:280px; background:radial-gradient(circle, rgba(253,185,19,0.35) 0%, transparent 70%); filter:blur(20px); pointer-events:none; animation: haloPulse 2s ease-in-out infinite; }
+@keyframes haloPulse { 0%,100%{opacity:0.6; transform:translateX(-50%) scale(1)} 50%{opacity:1; transform:translateX(-50%) scale(1.1)} }
+.bulb-text {
+	margin-top: 32px;
+	text-align: center;
+	font-family: 'JetBrains Mono', monospace;
+	font-size: 14px;
+	letter-spacing: 4px;
+	color: #aaa;
+	line-height: 1.4;
+	white-space: nowrap;
+	animation: textIn 0.8s 0.6s both;
+}
+.bulb-text span { color:#FDB913; }
+@keyframes textIn { from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:translateY(0)} }
+
+.readme { white-space:pre-wrap; }
+
+@media (max-width: 480px) {
+	.bulb-text {
+		font-size: 11px;
+		letter-spacing: 2px;
+		white-space: normal;
+	}
+}
